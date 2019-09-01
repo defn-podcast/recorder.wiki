@@ -1,13 +1,13 @@
-## Scope: 
+## Scope
 
 An app for podcast hosts and guests to record their voice 
 
-## UX Goals: 
+## UX Goals
 - Simple and intuitive to use
 - Minimal options, surfaced when needed
 - Sufficient feedback to the user so that they ‘know’ it’s all working
 
-## Features:
+## Features
 Create a podcast episode
 - something like a chat room / channel
 - Each episode can be joined using the episode link
@@ -37,7 +37,7 @@ Status of each participant is visible to the others
 - Recording / not
 - Health of waveform (green / amber / red … or fancier)
 
-## Notes / design choices:
+## Notes / design choices
 Will we give the server any powers? My vote is yes
 - At least one host is needed per cast to permit upload of recordings to S3
 - Would need user logins / social logins for the hosts
@@ -45,13 +45,13 @@ Will we give the server any powers? My vote is yes
 Alternatively only use server to coordinate / share status with 100% anonymity?
 - Less risk if server is compromised, more fragmented workflow
 
-## Deployment target: 
+## Deployment target
 Workstation / PC application
 
-## Platforms:
+## Platforms
 MacOS & Linux
 
-## Implementation:
+## Implementation
 ### UI CLJS on Electron?
 - Would be nice to motivate contributions from other CLJS developers
 - Depends on FFI options into lower layers
