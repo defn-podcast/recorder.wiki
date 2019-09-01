@@ -1,4 +1,6 @@
-## Scope: an app for podcast guests to record their voice 
+## Scope: 
+
+An app for podcast hosts and guests to record their voice 
 
 ## UX Goals: 
 - Simple and intuitive to use
@@ -67,26 +69,26 @@ https://github.com/ramirezd42/node-audio (uses Labsound)
 
 ### X-Platform Libs / Tools
 #### JUCE
-Audio library 
-Restrictive license for commercial products (does not affect us)
-C++
-https://github.com/WeAreROLI/JUCE 
+- Audio library 
+- Restrictive license for commercial products (does not affect us)
+- C++
+- https://github.com/WeAreROLI/JUCE 
 
 #### LabSound
-Audio library that talks to per platform system libs
-BSD License
-C++
-https://github.com/LabSound/LabSound
-FFMPEG
-Audio and video library
-GPL 2.1 license 
-C
-Pre-compiled binaries https://github.com/vot/ffbinaries-node
+- Audio library that talks to per platform system libs
+- BSD License
+- C++
+- https://github.com/LabSound/LabSound
+
+#### FFMPEG
+- Audio and video library
+- GPL 2.1 license 
+- C
+- Pre-compiled binaries https://github.com/vot/ffbinaries-node
 
 ### Per platform
-Linux ALSA https://www.alsa-project.org/wiki/Main_Page 
-Linux Pulse https://gavv.github.io/articles/pulseaudio-under-the-hood/ 
-OSX https://sourceforge.net/projects/sox/
-Of note, who knew sourceforge was still alive?
-
+- Linux ALSA https://www.alsa-project.org/wiki/Main_Page 
+- Linux Pulse https://gavv.github.io/articles/pulseaudio-under-the-hood/ 
+- OSX https://sourceforge.net/projects/sox/
+ - Of note, who knew sourceforge was still alive?
 
