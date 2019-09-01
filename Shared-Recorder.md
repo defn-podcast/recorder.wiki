@@ -1,6 +1,6 @@
 ## Scope
 
-An app for podcast hosts and guests to record their voice 
+A desktop app and server for podcast hosts and guests to record their voice and save the output to a shared drive.
 
 ## UX Goals
 - Simple and intuitive to use
@@ -31,7 +31,7 @@ Clap
 Stop recording
 
 Upload recording
-- If we wanted to get fancy we could also stream the file to S3 as the podcast is in flight and remove the need for this extra step
+- If we wanted to get fancy we could also stream the file as the podcast is in flight and remove the need for this extra step
 
 Status of each participant is visible to the others
 - Recording / not
@@ -39,7 +39,7 @@ Status of each participant is visible to the others
 
 ## Notes / design choices
 Will we give the server any powers? My vote is yes
-- At least one host is needed per cast to permit upload of recordings to S3
+- At least one host is needed per cast to permit upload of recordings
 - Would need user logins / social logins for the hosts
   - [ we could also use Vouch :) ]
 Alternatively only use server to coordinate / share status with 100% anonymity?
@@ -52,12 +52,19 @@ Workstation / PC application
 MacOS & Linux
 
 ## Implementation
+
 ### UI CLJS on Electron?
 - Would be nice to motivate contributions from other CLJS developers
 - Depends on FFI options into lower layers
+
 ### Gain
 - Hardware gain is the best way to obtain a decent quality input  (Wouter is the expert here)
 - How do we ensure gain is properly set x-platform?
+
+### Shared drive
+- S3
+- Dropbox ?
+- Google Drive ?
 
 ### How to unite the UI?
 - X-Platform audio library?
