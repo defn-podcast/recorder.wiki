@@ -87,8 +87,11 @@ https://github.com/ramirezd42/node-audio (uses Labsound)
 - Pre-compiled binaries https://github.com/vot/ffbinaries-node
 
 ### Per platform
-- Linux ALSA https://www.alsa-project.org/wiki/Main_Page 
-- Linux Pulse https://gavv.github.io/articles/pulseaudio-under-the-hood/ 
-- OSX https://sourceforge.net/projects/sox/
- - Of note, who knew sourceforge was still alive?
 
+#### Linux
+- ALSA https://www.alsa-project.org/wiki/Main_Page 
+- Pulse https://gavv.github.io/articles/pulseaudio-under-the-hood/ 
+
+#### macOS
+- SOX https://sourceforge.net/projects/sox/
+ - Of note, who knew sourceforge was still alive?
