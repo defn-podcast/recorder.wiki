@@ -67,12 +67,19 @@ MacOS & Linux
 - Google Drive ?
 
 ### How to unite the UI?
+- Browser?
 - X-Platform audio library?
 - Common protocols with integration to per platform tools?
 
 Example nodejs apps
 https://github.com/ashishbajaj99/mic (uses alsa and sox)
 https://github.com/ramirezd42/node-audio (uses Labsound)
+
+### Browser (preferred!!)
+- WebAudio has most of what we need
+https://github.com/mattdiamond/Recorderjs
+https://github.com/Jam3/audiobuffer-to-wav
+The latter can use 32bit floats to remove any waveform clipping
 
 ### X-Platform Libs / Tools
 #### JUCE
