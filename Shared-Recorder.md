@@ -77,8 +77,11 @@ https://github.com/ramirezd42/node-audio (uses Labsound)
 
 ### Browser (preferred!!)
 - WebAudio has most of what we need
-https://github.com/mattdiamond/Recorderjs
-https://github.com/Jam3/audiobuffer-to-wav
+
+- https://github.com/mattdiamond/Recorderjs
+
+- https://github.com/Jam3/audiobuffer-to-wav
+
 The latter can use 32bit floats to remove any waveform clipping
 
 ### X-Platform Libs / Tools
