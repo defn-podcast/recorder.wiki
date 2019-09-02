@@ -20,6 +20,7 @@ Approve joiner (hosts only)
 
 Test mic
 - Ensure that input waveform is healthy
+- Silence test to check static levels
 - Enable hardware selection
 - Provide waveform feedback / diagnostics / notes
 
