@@ -1,11 +1,12 @@
 ## Scope
 
-A desktop app and server for podcast hosts and guests to record their voice and save the output to a shared drive.
+A desktop app and server for podcast hosts and guests to record their voice and save the recordings to a shared location for mixing.
 
 ## UX Goals
 - Simple and intuitive to use
 - Minimal options, surfaced when needed
-- Sufficient feedback to the user so that they ‘know’ it’s all working
+- Sufficient feedback to the user so that they ‘know’ their audio setup is working locally
+- Shared status so that all participants have confidence that the group setup is working
 
 ## Features
 Create a podcast episode
@@ -27,12 +28,13 @@ Test mic
 Start recording
 
 Clap
-- Host only feature to send an inaudible ‘clap’ signal to the group
+- Host feature to mark a synchronisation point for the group
+ - will probably be some metadata that the client can save in the waveform file.
 
 Stop recording
 
 Upload recording
-- If we wanted to get fancy we could also stream the file as the podcast is in flight and remove the need for this extra step
+- possible enhancement: we could stream the file as the podcast is in flight and remove the need for this extra step
 
 Status of each participant is visible to the others
 - Recording / not
@@ -41,8 +43,9 @@ Status of each participant is visible to the others
 ## Notes / design choices
 Will we give the server any powers? My vote is yes
 - At least one host is needed per cast to permit upload of recordings
-- Would need user logins / social logins for the hosts
-  - [ we could also use Vouch :) ]
+- the upload destination should be pluggable
+- Logins / social logins needed for the hosts
+
 Alternatively only use server to coordinate / share status with 100% anonymity?
 - Less risk if server is compromised, more fragmented workflow
 
@@ -84,6 +87,10 @@ https://github.com/ramirezd42/node-audio (uses Labsound)
 - https://github.com/Jam3/audiobuffer-to-wav
 
 The latter can use 32bit floats to remove any waveform clipping
+
+## Lower level tools
+
+If for some reason the web audio fails us, we can look to integrate lower level tools
 
 ### X-Platform Libs / Tools
 #### JUCE
